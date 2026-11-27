@@ -1,11 +1,11 @@
-# Assignment for Data Engineer - Data Lake job position at Kambi
+# Restaurant Data Warehouse: Star Schema, ETL and Analytical SQL
 
 
 ## Introduction
-This assignment focuses on designing a data warehouse for Kambi Grill, a restaurant that operates a member's only grill. The data warehouse is designed to analyze various aspects related to orders, customers, campaigns, and items to improve business decision-making.
+This project designs a data warehouse for a members-only grill restaurant. The data warehouse is designed to analyze various aspects related to orders, customers, campaigns, and items to improve business decision-making.
 
 ## Project Overview
-The goal of this assignment is to create a data warehouse that can handle analytical queries related to gross generated revenue, order statistics, item popularity, customer preferences, and more. The data model follows a star schema structure, enabling efficient querying and analysis.
+The goal of this project is to create a data warehouse that can handle analytical queries related to gross generated revenue, order statistics, item popularity, customer preferences, and more. The data model follows a star schema structure, enabling efficient querying and analysis.
 
 ## Features
 - Star schema-based data model for efficient analytical querying.
@@ -25,7 +25,7 @@ The ETL process involves extracting data from various sources, transforming and 
 For detailed steps and code related to the ETL process, please refer to the ETL Process section.
 
 ## Challenges and Learnings
-Throughout this assignment, we encountered challenges related to data modeling, ETL process efficiency, and SQL query optimization. Overcoming these challenges provided valuable learnings in designing effective data warehouses and writing efficient SQL queries.
+Throughout this project, I worked through challenges related to data modeling, ETL process efficiency, and SQL query optimization. Overcoming these challenges provided valuable learnings in designing effective data warehouses and writing efficient SQL queries.
 
 
 ## Assumptions 
@@ -38,5 +38,5 @@ These assumptions impact the solution's scope and implementation. I consider one
 
 
 ## Contact Information
-For any inquiries or feedback regarding this assignment, please contact:
+For any inquiries or feedback regarding this project, please contact:
 - Email: pahlavan.maryam@gmail.com
